@@ -1,0 +1,14 @@
+# graceful
+
+> Graceful shutdown for Rust services: signal handling, connection draining, and RAII cleanup guards. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [shutdown-kit](https://docs.rs/shutdown-kit): v0.3.3, Graceful shutdown for Rust services: signal handling, connection draining, and RAII cleanup guards
+
+## Docs
+
+- [graceful site](https://graceful.wyattau.com/)
+- [Source](https://github.com/WyattAu/graceful)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
